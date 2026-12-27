@@ -1,0 +1,5 @@
+[
+  {"id":"RB-01","tags":["errors","deploy"],"step":"Compare 5xx rates by release and verify the rollout timestamp before considering a rollback."},
+  {"id":"RB-02","tags":["errors"],"step":"Break down failures by upstream dependency and inspect timeout counters."},
+  {"id":"RB-03","tags":["stable"],"step":"Check the affected customer segment and confirm alert scope before escalating."}
+]

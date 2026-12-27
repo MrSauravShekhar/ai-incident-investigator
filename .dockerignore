@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+.idea/
+*.iml
+target/
+*.jar
+__pycache__/
+*.db*
+*.sqlite*
+*.log
+*.pem
+*.key
+.git
